@@ -1,0 +1,13 @@
+# data and results (keep them out of the repository)
+InputSource/
+InputCNG/
+OutputCCF*/
+Validation/
+*.swc
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
